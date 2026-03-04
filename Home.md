@@ -1,7 +1,7 @@
 # 🏋️ GitFit
 
-## 📌 1. [Overview](Overview)
-## 🔎 2. [Research](Research)
-## 📊 3. [Business Model Canvas](Business-Model-Canvas)
-## 🚀 4. [MVP](MVP)
-## 🔄 5. [User Flows](User-Flows)
+## 📌 1. [Tổng quan](Tổng quan)
+## 🔎 2. [Nghiên cứu thị trường](Nghiên cứu thị trường)
+## 📊 3. [Mô hình kinh doanh](Mô hình kinh doanh)
+## 🚀 4. [Sản phẩm khả thi tối thiểu](Sản phẩm khả thi tối thiểu)
+## 🔄 5. [Luồng người dùng](Luồng người dùng)
