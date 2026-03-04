@@ -1,7 +1,7 @@
 # 🏋️ GitFit – Fitness Tracking App
 
 ## 💬 Slogan
-"Train Smart – Track Easy"
+"404 Fat Not Found - Khởi đầu hành trình thể hình của bạn một cách đơn giản nhất"
 
 ---
 
