@@ -1,9 +1,3 @@
-# 🔄 USER FLOWS
-
-Trang này mô tả các luồng hoạt động chính của người dùng trong hệ thống.
-
----
-
 # 🏋️ 1. Theo dõi tập luyện 
 
 ## 📌 Mục tiêu
