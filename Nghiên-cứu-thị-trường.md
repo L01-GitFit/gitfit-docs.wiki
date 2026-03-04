@@ -139,8 +139,7 @@ Tối giản hóa UI, ẩn các chỉ số nâng cao, chỉ hiển thị thông 
 
 Điều này khiến người mới bỏ cuộc trước khi kịp hình thành thói quen.
 
-**💡 Định hướng GitFit:**  
-App định hướng theo mô hình Freemium với việc miễn phí các tính năng cốt lõi giúp người dùng có trải nghiệm trọn vẹn mà không bị gò bó về chi phí. Tiếp theo đó sẽ có tính năng cao cấp có thu phí dành cho người dùng muốn nâng cao trải nghiệm cá nhân như trợ lý AI lên kế hoạch tập luyện tự động.
+**💡 Định hướng GitFit:** App định hướng theo mô hình Freemium với việc miễn phí các tính năng cốt lõi giúp người dùng có trải nghiệm trọn vẹn mà không bị gò bó về chi phí. Tiếp theo đó sẽ có tính năng cao cấp có thu phí dành cho người dùng muốn nâng cao trải nghiệm cá nhân như trợ lý AI lên kế hoạch tập luyện tự động.
 ---
 
 ## 🤝 Gap 3: Thiếu hụt "Người đồng hành ảo"
