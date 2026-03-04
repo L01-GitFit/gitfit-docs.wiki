@@ -121,7 +121,7 @@ Dựa trên quá trình khảo sát thực tế, nhóm nhận diện Gap lớn n
 
 ---
 
-## 🚧 Gap 1: Rào cản về trải nghiệm người dùng (UX)
+## 🚧 Gap 1: Rào cản về trải nghiệm người dùng
 
 Các app hiện tại lạm dụng thuật ngữ chuyên môn (RPE, 1RM, Macros).
 
@@ -133,7 +133,7 @@ Tối giản hóa UI, ẩn các chỉ số nâng cao, chỉ hiển thị thông 
 
 ---
 
-## 💳 Gap 2: Rào cản về kinh tế (The Paywall)
+## 💳 Gap 2: Rào cản về kinh tế
 
 Đa số ứng dụng hiện nay bóp nghẹt trải nghiệm bản miễn phí bằng cách giới hạn lịch sử tập hoặc biểu đồ tiến độ. Điều này khiến người mới dễ nản lòng và bỏ cuộc trước khi kịp hình thành thói quen tập luyện bền vững.
 
@@ -159,7 +159,7 @@ Xây dựng logic "PT bỏ túi" dựa trên chỉ số cơ thể, đưa ra lộ
 
 ---
 
-## 🔥 Gap 4: Động lực duy trì (Retention Mechanism)
+## 🔥 Gap 4: Động lực duy trì
 
 Vấn đề lớn nhất của người mới là bỏ tập sau 1-2 tuần đầu.
 
