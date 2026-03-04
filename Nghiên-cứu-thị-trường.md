@@ -135,12 +135,13 @@ Tối giản hóa UI, ẩn các chỉ số nâng cao, chỉ hiển thị thông 
 
 ## 💳 Gap 2: Rào cản về kinh tế (The Paywall)
 
-Đa số ứng dụng hiện nay bóp nghẹt trải nghiệm bản miễn phí bằng cách giới hạn lịch sử tập hoặc biểu đồ tiến độ.
+Đa số ứng dụng hiện nay bóp nghẹt trải nghiệm bản miễn phí bằng cách giới hạn lịch sử tập hoặc biểu đồ tiến độ. Điều này khiến người mới dễ nản lòng và bỏ cuộc trước khi kịp hình thành thói quen tập luyện bền vững.
 
-Điều này khiến người mới bỏ cuộc trước khi kịp hình thành thói quen.
+**💡 Định hướng GitFit:**
+Phát triển theo mô hình **Freemium** với triết lý đặt trải nghiệm người dùng làm trọng tâm:
 
-**💡 Định hướng GitFit:** 
-Xây dựng logic "PT bỏ túi" dựa trên chỉ số cơ thể, đưa ra lộ trình an toàn và dễ hiểu.
+* **Tính năng cốt lõi miễn phí:** Cho phép người dùng truy cập trọn vẹn lịch sử tập luyện và biểu đồ tiến độ, đảm bảo hành trình theo dõi sức khỏe không bị gián đoạn.
+* **Nâng cao trải nghiệm (Premium):** Cung cấp các gói trả phí cho những tính năng đột phá, tiêu biểu là **Trợ lý AI cá nhân hóa** – hỗ trợ tự động thiết lập lộ trình tập luyện chuyên sâu và tối ưu hóa kế hoạch dựa trên thể trạng riêng biệt của từng người.
 
 ---
 
