@@ -1,6 +1,6 @@
 # 🏋️ GitFit
 
-## 📌 1. [Overview](Overview)
+## 📌 1. [Tổng quan](Overview)
 ## 🔎 2. [Market Research](Market-Research)
 ## 📊 3. [Business Model Canvas](Business-Model-Canvas)
 ## 🚀 4. [MVP](MVP)
