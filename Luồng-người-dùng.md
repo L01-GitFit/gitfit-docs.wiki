@@ -11,7 +11,7 @@ Cho phép người dùng:
 
 ---
 ## 🗺️ Sơ đồ User Flow
-<img width="500" height="1350" alt="Theo dõi tập luyện" src="https://github.com/user-attachments/assets/65001186-51a3-4458-b3f9-c07e0b561ad1" />
+<img width="500" height="1350" alt="Theo dõi tập luyện" src="https://github.com/user-attachments/assets/99e29966-612f-41dd-b782-130c5f7be445" />
 
 ---
 
@@ -31,6 +31,6 @@ Phần này mô tả chức năng quản lý tài khoản và thiết lập hồ
 
 
 ## 🗺️ Sơ đồ User Flow
-<img width="500" height="1200" alt="Quản lý Tài khoản và Hồ sơ" src="https://github.com/user-attachments/assets/0cb29e16-6d17-45ac-b145-bbc10de359f4" />
+<img width="500" height="1200" alt="Quản lý Tài khoản và Hồ sơ" src="https://github.com/user-attachments/assets/c9da96ca-30f5-4dfb-aa18-ef7d5f0c5c84" />
 
 
