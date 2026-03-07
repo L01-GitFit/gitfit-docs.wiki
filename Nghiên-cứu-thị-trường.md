@@ -109,4 +109,89 @@ Một thư viện dữ liệu tốt nhưng trải nghiệm người dùng chưa 
 | 🔍 Lọc bỏ thông số phức tạp | Không | Hạn chế | Có | Không | Không | Có |
 | 💰 Mức độ miễn phí lâu dài | Thấp | Thấp | Cao | Thấp | Trung bình | Cao |
 | 📊 Theo dõi tiến độ trực quan | Có | Không | Không | Có | Có | Có |
-| 🔥 Cơ chế duy trì động lực (Streak) | Không | Không | Không | Không | Không | Có |
+| 🔥 Cơ chế duy trì động lực (Streak) | Không | Không | Không | Không | Không | Có |Đây là nội dung nghiên cứu thị trường của bạn đã được chuyển sang định dạng **Markdown**, tối ưu hóa cho Wiki với các icon và cấu trúc đồng bộ với phần trước bạn đã cung cấp.
+
+---
+
+# 📊 4. KHẢO SÁT NGƯỜI DÙNG
+
+Nghiên cứu được thực hiện nhằm xác định nhu cầu thực tế và khoảng trống của các ứng dụng fitness hiện có, tập trung vào nhóm **người mới bắt đầu** — đối tượng có tỷ lệ bỏ cuộc cao nhất.
+
+---
+
+## 👥 4.1 Đặc điểm mẫu khảo sát
+
+### 📍 Nhân khẩu học
+
+* **Độ tuổi:** Chủ yếu là thế hệ trẻ.
+* **18–24 tuổi:** 56.4%
+* **25–30 tuổi:** 23.1%
+
+
+* **Đối tượng:** Sinh viên và nhân viên văn phòng (có nhu cầu cao nhưng hạn chế về chi phí và kiến thức).
+* **Giới tính:** Nam (59%) và Nữ (41%).
+
+### 🏋️ Kinh nghiệm tập luyện
+
+Gần **70%** người tham gia khảo sát thuộc nhóm "mới tinh":
+
+* **Chưa từng tập:** 38.5%
+* **Tập dưới 6 tháng:** 30.8%
+
+### 🏠 Địa điểm tập luyện
+
+* **Tập tại nhà:** 48.7%
+* **Phòng gym bình dân:** 30.8%
+
+> **Nhận xét:** Nhu cầu hướng dẫn tồn tại ở mọi không gian, đặc biệt khi không có PT trực tiếp.
+
+---
+
+## ⚠️ 4.2 Hành vi và khó khăn cốt lõi
+
+| Vấn đề | Số liệu | Hệ quả |
+| --- | --- | --- |
+| **Thiếu hệ thống theo dõi** | **41%** | Chỉ dựa vào trí nhớ, dễ nản vì không thấy tiến bộ. |
+| **Không biết nên tập gì** | **43.6%** | Lúng túng tại phòng tập, không biết bắt đầu từ đâu. |
+| **Phòng gym quá đông** | **25.6%** | Bị chiếm máy, gây gián đoạn và mất hứng thú tập. |
+| **Bỏ cuộc sớm** | **~50%** | Thường bỏ tập ngay trong tháng đầu tiên. |
+
+---
+
+## 🚫 4.3 Đánh giá các ứng dụng hiện có
+
+Người dùng chưa hài lòng với các app hiện tại do:
+
+1. **Rào cản chi phí:** Tính năng cơ bản bị khóa sau Paywall (**42.9%**).
+2. **Thiếu linh hoạt:** Không có gợi ý thay thế khi máy tập bị chiếm (**42.9%**).
+3. **Rào cản ngôn ngữ:** Nội dung thuần tiếng Anh, khó hiểu thuật ngữ (**28.6%**).
+4. **Giao diện:** Quá nhiều thông số chuyên sâu gây "ngợp" (**17.9%**).
+
+---
+
+## 🎯 4.4 Kỳ vọng đối với GitFit
+
+Người dùng mong muốn một công cụ thực dụng:
+
+* **59%:** Cần lịch tập có sẵn cho người mới.
+* **56.4%:** Gợi ý bài tập thay thế thông minh.
+* **38.5%:** Có trợ lý AI hỗ trợ giải đáp nhanh.
+* **30.8%:** Theo dõi tiến độ hoàn toàn miễn phí.
+
+---
+
+# 💡 5. USER INSIGHTS (PHÁT HIỆN CỐT LÕI)
+
+Dựa trên dữ liệu, nhóm rút ra 4 Insight quan trọng để định hình sản phẩm:
+
+> **📌 Insight 1: Người mới cần "chỉ tay ray ngón" hơn là phân tích**
+> Họ không cần biểu đồ 1RM phức tạp, họ cần biết: *"Bây giờ tôi phải tập bài gì, máy nào?"* ngay lập tức.
+
+> **📌 Insight 2: "Điểm rơi" bỏ cuộc nằm ở khoảnh khắc bối rối**
+> Khi máy bị chiếm hoặc quên bài, người dùng dễ cảm thấy lạc lõng và muốn đi về. Ứng dụng phải xử lý được "tình huống thực tế" này.
+
+> **📌 Insight 3: Ứng dụng hiện tại chỉ là "Sổ ghi chép", chưa phải "Người hướng dẫn"**
+> Hầu hết ứng dụng chỉ lưu trữ dữ liệu tĩnh, thiếu sự tương tác và hỗ trợ ra quyết định theo ngữ cảnh (ví dụ: thay đổi bài tập khi phòng đông).
+
+> **📌 Insight 4: Cơn khát "PT ảo" chi phí thấp**
+> Người dùng muốn sự chuyên nghiệp của một PT (lịch tập, hướng dẫn, động lực) nhưng với mức giá dễ tiếp cận hoặc miễn phí.
